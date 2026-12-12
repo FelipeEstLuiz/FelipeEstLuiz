@@ -49,6 +49,7 @@ I am a passionate software developer with experience in backend and frontend tec
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white)
 ![TortoiseSVN](https://img.shields.io/badge/TortoiseSVN-809CC9?style=for-the-badge&logo=subversion&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 
 ## 🌐 Connect with me
 
